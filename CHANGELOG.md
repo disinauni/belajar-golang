@@ -9,6 +9,7 @@ Semua perubahan penting pada proyek belajar-golang dicatat di file ini. Format m
 - Favicon & og-image diganti dari desain generik `</>` (sebelumnya identik persis dengan belajar-cpp dan belajar-python) menjadi wajah gopher minimalis warna cyan, terinspirasi maskot resmi Go tanpa meniru artwork-nya persis.
 - Sistem warna `primary` di seluruh UI situs diganti dari biru generik (`#3b82f6`, identik dengan belajar-cpp/python/sql) ke scale cyan resmi Tailwind (`#22d3ee`/`#0891b2`), konsisten dengan favicon baru — mencakup `tailwind.config.ts`, `theme-color` meta tag, state tombol snippet aktif di playground, warna inline-code di prosa lesson, dan gradient/grid/pills di og-image. Warna `accent` (ungu) sengaja dipertahankan.
 - README diseragamkan strukturnya dengan keluarga situs belajar-* lainnya: badge Deploy & E2E ditambahkan, paragraf keanggotaan [ekosistem disinauni](https://disinauni.my.id).
+- README: [Belajar Matematika](https://github.com/disinauni/belajar-matematika) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
 
 ### Fixed
 - Tombol "Mulai Belajar" di homepage mengarah ke slug lesson yang salah (`01-apa-itu-programming`, seharusnya `01-apa-itu-go` sesuai `curriculum.ts` & nama file MDX) — broken link (404) yang sudah ada sejak lama, ketahuan tidak sengaja saat investigasi sistem warna.
