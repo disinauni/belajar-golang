@@ -26,7 +26,7 @@
 
 Kurikulumnya tidak sekadar menyalin urutan bahasa lain: dua unit terakhir (**Concurrency** dan **Practical Go**) dirancang khusus untuk fitur khas Go — goroutine, channel, dan error handling ala Go — yang tidak punya padanan di keluarga situs C++/Python/SQL.
 
-Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), [Belajar Python](https://github.com/disinauni/belajar-python), [Belajar SQL](https://github.com/disinauni/belajar-sql), [Belajar Rust](https://github.com/disinauni/belajar-rust), dan [Belajar Matematika](https://github.com/disinauni/belajar-matematika).
+Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), [Belajar Python](https://github.com/disinauni/belajar-python), [Belajar SQL](https://github.com/disinauni/belajar-sql), [Belajar Rust](https://github.com/disinauni/belajar-rust), [Belajar Matematika](https://github.com/disinauni/belajar-matematika), dan [Belajar Fisika](https://github.com/disinauni/belajar-fisika).
 
 **Ditujukan untuk:**
 - Siswa SMP & SMA yang belajar Go untuk pertama kali
